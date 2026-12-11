@@ -1,6 +1,3 @@
-#ifndef DIGRAFO_H
-#define DIGRAFO_H
-
 typedef struct digrafo Digrafo;
 
 typedef enum {
@@ -16,5 +13,3 @@ int digrafo_adicionar_aresta(Digrafo *d, int origem, int destino);
 int digrafo_num_vertices(const Digrafo *d);
 void digrafo_exibir(const Digrafo *d);
 StatusTopologico digrafo_ordenar_kahn(const Digrafo *d, int *resultado, int *total_ordenados);
-
-#endif
